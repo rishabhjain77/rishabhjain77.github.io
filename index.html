@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rishabh Jain</title>
+<meta name="description" content="Rishabh Jain, data and AI engineer in Atlanta. Databricks pipelines, forecasting, and LLM applications on enterprise data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a technical portfolio read by recruiters and hiring managers
+   IDEA an engineering datasheet for one engineer: exact panels, a cobalt title strip
+   PICTURE his real data path drawn as a route: sources, bronze, silver, gold, models, apps
+   COLOUR white ground, black ink, cobalt #1240e0 lead, medallion bronze/silver/gold as the subject's own accents
+   TYPE Space Grotesk 600 display + Inter text
+   LAYOUT laptop: title across the top, the route full width beneath; phone: title, vertical route, links */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#eef1f8);--mute:light-dark(#4a5060,#a7aec0);--cob:light-dark(#1240e0,#5b7dff);--pale:light-dark(#eef2ff,#121a33);--line:light-dark(#d6dcef,#26304f);--bronze:#b8733a;--silver:#8f99a6;--gold:#d4a017}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.4vw,36px);text-wrap:balance}
+h3{font-size:19px}
+a{color:var(--cob)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:10px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:#1240e0;color:#fff}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:12px max(5vw,16px)}
+.nav b{font-family:"Space Grotesk",sans-serif;font-size:19px;letter-spacing:-.01em}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.nav a{color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:6px 0}
+.nav a:hover,.nav a:focus-visible{text-decoration:underline;outline:none}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <b>Rishabh Jain</b>
+    <nav aria-label="Sections"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--pale);border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(34px,4.6vw,52px);max-width:17ch;text-wrap:balance}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px 48px;align-items:end}
+.hero p.lead{font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font-weight:600;text-decoration:none;border:1.5px solid var(--cob);color:var(--cob);background:var(--bg)}
+.btn.main{background:var(--cob);color:#fff}
+.btn:hover,.btn:focus-visible{outline:3px solid color-mix(in srgb,var(--cob) 35%,transparent);outline-offset:2px}
+.mail{font-size:14px;color:var(--mute);margin-top:10px}
+.route{margin-top:clamp(24px,3vw,40px);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px}
+.route .fig{position:relative;height:300px}
+.route .fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.route figcaption{font-size:14px;color:var(--mute);padding:4px 10px 6px}
+@media(max-width:760px){.hero .top{grid-template-columns:minmax(0,1fr)}.route .fig{height:560px}}
+</style>
+<section class="hero band">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>I build data platforms and the AI that runs on top of them.</h1>
+        <p class="lead">Data and AI engineer in Atlanta with 4+ years across banking, healthcare, and energy. Today I forecast natural gas demand and storm work orders on Databricks for a major U.S. utility, and build the LLM applications that sit on that data.</p>
+      </div>
+      <div>
+        <div class="btns">
+          <a class="btn main" href="https://www.linkedin.com/in/rishabh-djain/">LinkedIn</a>
+          <a class="btn" href="https://github.com/rishabhjain77">GitHub</a>
+          <a class="btn" href="mailto:jainrishabh991.rj@gmail.com">Email</a>
+        </div>
+        <div class="mail">jainrishabh991.rj@gmail.com · Open to Data Engineer, Analytics Engineer, and AI Engineer roles</div>
+      </div>
+    </div>
+    <figure class="route" style="margin-inline:0;margin-bottom:0">
+      <div class="fig" id="route" role="img" aria-label="Data path: weather, NOAA and meter data flow into bronze, silver and gold layers on Databricks, then into forecasting and LLM models, then into dashboards and Genie agents."></div>
+      <figcaption>How my work fits together: raw data lands in bronze, is cleaned in silver, modeled in gold, and feeds forecasts, AI models, dashboards, and agents.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--pale);color:var(--cob)}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.fig2{font-family:"Space Grotesk",sans-serif;font-size:30px;font-weight:700;color:var(--ink);line-height:1;margin-top:auto;padding-top:8px}
+.fig2 small{display:block;font:500 14px/1.4 Inter,sans-serif;color:var(--mute);margin-top:6px}
+.stack{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:980px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Selected work at a major U.S. natural gas utility</h2>
+    <p class="lead">Production forecasting, data engineering, and AI on Databricks, from raw data to the dashboards and agents people use.</p>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.proj a.card{text-decoration:none;color:inherit}
+.proj a.card:hover,.proj a.card:focus-visible{border-color:var(--cob);outline:none}
+.proj .go{color:var(--cob);font-weight:600;font-size:14px;margin-top:auto}
+@media(max-width:700px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects" style="background:var(--pale)">
+  <div class="wrap">
+    <h2>Projects on GitHub</h2>
+    <p class="lead">Side and graduate projects, with the code to read.</p>
+    <div class="proj" id="proj"></div>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:28px 0 0;padding:0;border-left:3px solid var(--cob)}
+.tl li{position:relative;padding:0 0 26px 24px}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--cob)}
+.tl .when{font-size:14px;color:var(--mute);white-space:nowrap}
+.tl .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
+.tl p{margin:4px 0 0;color:var(--mute);max-width:75ch;font-size:15px}
+</style>
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="tl" id="tl"></ol>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;margin-top:28px}
+.sk h3{font-size:16px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:14px;padding:4px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg)}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.edu div{border-top:3px solid var(--cob);padding-top:12px}
+.edu p{margin:4px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.sk,.edu{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sk,.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills" style="background:var(--pale)">
+  <div class="wrap">
+    <h2>Skills and education</h2>
+    <div class="sk" id="sk"></div>
+    <div class="edu">
+      <div><h3>M.S. Information Systems</h3><p>Georgia State University, Big Data Analytics, 2024. Delta Scholarship.</p></div>
+      <div><h3>B.E. Information Technology</h3><p>Mumbai University, 2021. Gold Medal, rank 1 in the program.</p></div>
+      <div><h3>Certification and speaking</h3><p>Microsoft Certified: Azure Data Engineer Associate (2024). Guest lecture on AI Engineering for computer science students (2026).</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{background:#1240e0;color:#fff}
+.cta h2{color:#fff;max-width:20ch}
+.cta p{color:#dfe6ff;max-width:60ch}
+.cta .btn{background:#fff;color:#1240e0;border-color:#fff}
+.cta .btn.ghost{background:transparent;color:#fff}
+.foot{font-size:14px;color:var(--mute);padding:18px max(5vw,16px)}
+</style>
+<section class="band cta" id="contact">
+  <div class="wrap">
+    <h2>Let's talk about your data and AI work.</h2>
+    <p>I'm open to Data Engineer, Analytics Engineer, and AI Engineer roles. Send me a message on LinkedIn or email me at jainrishabh991.rj@gmail.com.</p>
+    <div class="btns" style="margin-top:18px">
+      <a class="btn" href="mailto:jainrishabh991.rj@gmail.com">Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/rishabh-djain/">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/rishabhjain77">GitHub</a>
+    </div>
+  </div>
+</section>
+<footer class="foot"><div class="wrap">Rishabh Jain · Atlanta, GA</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const work=[
+  {tag:'Forecasting',t:'Gas demand forecasting',d:'Daily and hourly natural gas demand forecasts built on Databricks pipelines that ingest live weather and demand data.',f:'22% lower MAPE',fs:'versus the previous method, on a held-out period',s:'Prophet · LightGBM · Chronos-2 · Databricks · Sigma'},
+  {tag:'Forecasting + AI',t:'Storm work-order forecasting',d:'Fine-tuned gpt-oss-120b to rate storm severity from NOAA descriptions, then combined it with ArcGIS population and economic features in an ensemble forecast.',f:'Live storm dashboard',fs:'forecasts served to operations through an ArcGIS Storm Impact Dashboard',s:'gpt-oss-120b · LightGBM · XGBoost · MLflow · Model Serving'},
+  {tag:'AI engineering',t:'Analytics bot with Genie agents',d:'One place to ask business questions. A router sends each question to the right domain-specific Databricks Genie agent, built on governed metric views.',f:'Governed answers',fs:'every agent reads from shared metric definitions',s:'Databricks Genie · metric views · Unity Catalog'},
+  {tag:'AI engineering',t:'Multimodal RAG for compliance',d:'Answers regulatory questions from policy documents and engineering drawings, including text, images, and tables, with source citations.',f:'85% accuracy',fs:'on regulatory compliance questions',s:'RAG · Azure AI Search · LlamaIndex'},
+  {tag:'Data engineering',t:'Customer matching',d:'A fuzzy-matching pipeline that links customer records to third-party market data for marketing and economic development teams.',f:'62% → 94%',fs:'customer match rate',s:'Python · fuzzy matching · Databricks'},
+  {tag:'Data engineering',t:'Production data solutions',d:'Eight solutions moved into production on Databricks and Microsoft Fabric, using Data Vault 2.0 and star schemas, including the CEO dashboard with 15+ KPIs.',f:'30% less reporting effort',fs:'across the delivered solutions',s:'Data Vault 2.0 · medallion · Microsoft Fabric · Power BI'}
+];
+document.getElementById('cards').innerHTML=work.map(w=>`<article class="card"><span class="tag">${esc(w.tag)}</span><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p><div class="fig2">${esc(w.f)}<small>${esc(w.fs)}</small></div><div class="stack">${esc(w.s)}</div></article>`).join('');
+
+const proj=[
+  {t:'LLM Travel Planner',u:'https://github.com/rishabhjain77/LLM-Travel-Planner',d:'Plans a full trip from live Skyscanner flight and hotel data, with retrieval over 363 U.S. city guides and an itinerary streamed from a local Llama 2 model. Team project.',s:'Python · Flask · Llama 2 · LangChain · ChromaDB'},
+  {t:'Jain Gyan Yatra',u:'https://github.com/rishabhjain77/JainWorldLLM',d:'A RAG assistant that answers questions about Jain philosophy from the Jainworld.com knowledge base, with spoken answers. Team project.',s:'FastAPI · Groq (Llama 3.1) · sentence-transformers · ChromaDB'},
+  {t:'Fake News Prediction with Spark',u:'https://github.com/rishabhjain77/Fake-News-Prediction-using-Spark',d:'Classifies news articles as real or fake using the full article text, built to scale on Databricks.',s:'Databricks · PySpark'},
+  {t:'Likes Prediction',u:'https://github.com/rishabhjain77/Likes_Prediction',d:'Predicts the popularity of Hugging Face models from 20+ attributes pulled through the Hugging Face API, comparing H2O models.',s:'R · H2O · Hugging Face API'}
+];
+document.getElementById('proj').innerHTML=proj.map(p=>`<a class="card" href="${esc(p.u)}"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="stack">${esc(p.s)}</div><span class="go">View on GitHub →</span></a>`).join('');
+
+const tl=[
+  {r:'Data/AI Analyst',c:'LanceSoft, contract at a major U.S. natural gas utility',w:'Oct 2024 – Present',d:'Forecasting, Databricks pipelines, production dashboards, and LLM applications, from storm work orders to Genie agents.'},
+  {r:'Data Analyst',c:'EyeSouth Partners',w:'May 2024 – Aug 2024',d:'Azure Data Factory pipelines for 40+ eye-care locations, a Synapse snowflake schema, and Power BI reporting.'},
+  {r:'Data Engineer Intern',c:'Big Leap',w:'Jan 2024 – Apr 2024',d:'Python pipelines, a PostgreSQL backend, and an LLM feature for editing music loops with natural-language prompts.'},
+  {r:'Graduate Research and Teaching Assistant',c:'Georgia State University',w:'Aug 2023 – Jul 2024',d:'Teaching assistant for Introduction to Python Programming, and LLM research on student chat data using Neo4j graphs.'},
+  {r:'Data Engineer',c:'LTIMindtree, for ABSA Bank',w:'Jul 2021 – Jul 2023',d:'Spark pipelines over 20TB+ of banking data, change data capture with SCD Type 2, and support for 300+ ETL applications.'}
+];
+document.getElementById('tl').innerHTML=tl.map(x=>`<li><div class="row"><h3>${esc(x.r)} · ${esc(x.c)}</h3><span class="when">${esc(x.w)}</span></div><p>${esc(x.d)}</p></li>`).join('');
+
+const sk=[
+  ['Data engineering',['Databricks','Lakeflow','Unity Catalog','Apache Spark','PySpark','Azure Data Factory','Airflow','dbt']],
+  ['Data modeling',['Medallion architecture','Data Vault 2.0','Star schema','SCD Type 2','Change data capture']],
+  ['Forecasting and ML',['Prophet','LightGBM','XGBoost','Chronos-2','MLflow','Model Serving']],
+  ['AI',['LLM fine-tuning','RAG','Databricks Genie','LangChain','LlamaIndex','ChromaDB']],
+  ['Cloud and databases',['Azure','ADLS Gen2','Synapse','Snowflake','SQL Server','PostgreSQL']],
+  ['Analytics',['Power BI','DAX','Microsoft Fabric','Sigma','ArcGIS','SQL','Python']]
+];
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+/* Hero route: stations along one bold line; horizontal on wide screens, vertical on narrow */
+const st=[
+  {n:'Sources',s:'Weather · NOAA · meters',c:'var(--mute)'},
+  {n:'Bronze',s:'Raw, as it arrived',c:'var(--bronze)'},
+  {n:'Silver',s:'Cleaned and validated',c:'var(--silver)'},
+  {n:'Gold',s:'Modeled for use',c:'var(--gold)'},
+  {n:'Models',s:'Forecasts · LLMs',c:'var(--cob)'},
+  {n:'Apps',s:'Dashboards · Genie agents',c:'var(--cob)'}
+];
+const box=document.getElementById('route');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const draw=()=>{
+  const W=box.clientWidth,H=box.clientHeight,v=W<620;
+  const pad=v?70:Math.max(110,W*.09);
+  const pts=st.map((_,i)=>v?{x:44,y:40+i*((H-80)/(st.length-1))}:{x:pad+i*((W-2*pad)/(st.length-1)),y:H*.42});
+  const path=pts.map((p,i)=>(i?'L':'M')+p.x.toFixed(1)+' '+p.y.toFixed(1)).join(' ');
+  let g=`<path d="${path}" fill="none" stroke="var(--line)" stroke-width="14" stroke-linecap="round"/>`;
+  g+=`<path id="rp" d="${path}" fill="none" stroke="var(--cob)" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>`;
+  pts.forEach((p,i)=>{
+    const s=st[i],r=v?15:20;
+    g+=`<circle cx="${p.x}" cy="${p.y}" r="${r+6}" fill="var(--bg)"/><circle cx="${p.x}" cy="${p.y}" r="${r}" fill="${s.c}"/><circle cx="${p.x-r*.3}" cy="${p.y-r*.3}" r="${r*.32}" fill="#fff" opacity=".35"/>`;
+    if(v){
+      g+=`<text x="${p.x+34}" y="${p.y-2}" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="18" fill="var(--ink)">${esc(s.n)}</text><text x="${p.x+34}" y="${p.y+18}" font-size="14" fill="var(--mute)">${esc(s.s)}</text>`;
+    }else{
+      const up=i%2===0,ty=up?p.y-48:p.y+56;
+      g+=`<text x="${p.x}" y="${ty}" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="${W<900?16:19}" fill="var(--ink)">${esc(s.n)}</text><text x="${p.x}" y="${ty+20}" text-anchor="middle" font-size="14" fill="var(--mute)">${esc(s.s)}</text>`;
+    }
+  });
+  if(!v){
+    const a=pts[1].x-22,b=pts[3].x+22;
+    g+=`<rect x="${a}" y="${H-46}" width="${b-a}" height="30" rx="6" fill="var(--pale)"/><text x="${(a+b)/2}" y="${H-26}" text-anchor="middle" font-size="14" font-weight="600" fill="var(--cob)">Databricks medallion layers</text>`;
+  }
+  g+=reduce?`<circle cx="${pts[0].x}" cy="${pts[0].y}" r="9" fill="var(--cob)" stroke="var(--bg)" stroke-width="3"/>`:`<circle r="9" fill="var(--cob)" stroke="var(--bg)" stroke-width="3"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#rp"/></animateMotion></circle>`;
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true" style="font-family:Inter,sans-serif">${g}</svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
+</body>
+</html>
